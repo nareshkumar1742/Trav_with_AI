@@ -1,0 +1,61 @@
+vehicle_number,vehicle_type,number_of_seats,budget_per_day,booked_dates,place_available,rating
+WAY001,SUV,7,2551,Available,Wayanad,3.9
+WAY002,Rental Bike,2,1177,2025-11-26 to 2025-11-27,Wayanad,4.4
+WAY003,Car,4,1595,2025-11-21 to 2025-11-26,Wayanad,3.5
+WAY004,Rental Bike,2,1166,2025-11-26 to 2025-11-30,Wayanad,3.8
+WAY005,Bus,49,11315,Available,Wayanad,4.6
+WAY006,Rental Bike,2,1157,2025-10-23 to 2025-10-25,Wayanad,3.8
+WAY007,Hatchback,5,1604,2025-09-30 to 2025-10-03,Wayanad,4.8
+WAY008,Bus,49,11305,2025-11-15 to 2025-11-20,Wayanad,3.7
+WAY009,Van,8,3330,2025-12-07 to 2025-12-12,Wayanad,4.8
+WAY010,Tempo,17,3393,Available,Wayanad,3.6
+WAY011,Rental Bike,2,1195,2025-09-28 to 2025-10-05,Wayanad,3.8
+WAY012,Car,5,1784,2025-11-03 to 2025-11-05,Wayanad,4.1
+WAY013,Rental Bike,2,1143,2025-12-14 to 2025-12-20,Wayanad,3.6
+WAY014,SUV,7,3593,Available,Wayanad,3.7
+WAY015,Van,10,3340,2025-10-29 to 2025-11-05,Wayanad,4.7
+VAR016,Car,4,2341,2025-10-28 to 2025-11-01,Varkala,3.9
+VAR017,Rental Bike,2,1090,Available,Varkala,4.0
+VAR018,SUV,8,3310,Available,Varkala,4.5
+VAR019,Rental Bike,2,935,2025-11-28 to 2025-12-03,Varkala,3.9
+VAR020,Bus,49,11677,2025-11-03 to 2025-11-05,Varkala,5.0
+VAR021,Rental Bike,2,1060,2025-09-24 to 2025-10-01,Varkala,3.7
+VAR022,SUV,7,3893,2025-09-26 to 2025-09-30,Varkala,4.1
+VAR023,Van,12,2714,Available,Varkala,4.8
+VAR024,Car,4,2198,Available,Varkala,4.6
+VAR025,Hatchback,5,1614,2025-10-08 to 2025-10-12,Varkala,3.5
+VAR026,SUV,8,3525,Available,Varkala,4.3
+VAR027,Car,5,2361,2025-12-04 to 2025-12-06,Varkala,3.7
+VAR028,Hatchback,4,2052,Available,Varkala,4.9
+VAR029,Car,5,2000,2025-11-03 to 2025-11-10,Varkala,4.7
+VAR030,Rental Bike,2,829,2025-11-29 to 2025-11-30,Varkala,3.6
+VAG031,Van,8,3290,Available,Vagamon,3.7
+VAG032,Van,12,2538,2025-12-04 to 2025-12-08,Vagamon,4.9
+VAG033,Bus,35,10920,2025-12-12 to 2025-12-18,Vagamon,4.1
+VAG034,Bus,49,8495,2025-09-26 to 2025-09-29,Vagamon,3.5
+VAG035,Bus,35,10410,2025-09-27 to 2025-10-03,Vagamon,4.4
+VAG036,Rental Bike,2,834,Available,Vagamon,4.8
+VAG037,Car,4,1785,2025-10-15 to 2025-10-20,Vagamon,3.7
+VAG038,Bus,49,8995,Available,Vagamon,4.7
+VAG039,Rental Bike,2,848,2025-11-12 to 2025-11-15,Vagamon,4.1
+VAG040,Van,12,2310,2025-12-09 to 2025-12-10,Vagamon,3.6
+VAG041,SUV,8,2723,2025-10-12 to 2025-10-17,Vagamon,4.2
+VAG042,Van,8,2770,2025-09-27 to 2025-10-01,Vagamon,4.7
+VAG043,Hatchback,4,1551,2025-11-26 to 2025-12-03,Vagamon,3.5
+VAG044,Car,4,1670,2025-11-18 to 2025-11-20,Vagamon,4.8
+VAG045,Car,4,1888,2025-11-06 to 2025-11-09,Vagamon,4.9
+MUN046,Hatchback,5,1792,2025-11-28 to 2025-12-04,Munnar,4.6
+MUN047,Rental Bike,2,897,2025-09-25 to 2025-09-30,Munnar,4.6
+MUN048,Car,5,1558,2025-11-18 to 2025-11-23,Munnar,4.9
+MUN049,Bus,35,8232,Available,Munnar,3.6
+MUN050,Rental Bike,2,835,2025-12-13 to 2025-12-20,Munnar,3.9
+MUN051,Car,4,2092,2025-12-06 to 2025-12-07,Munnar,4.1
+MUN052,Bus,49,11828,2025-12-12 to 2025-12-18,Munnar,4.0
+MUN053,Tempo,12,3268,2025-10-26 to 2025-10-30,Munnar,4.0
+MUN054,Hatchback,4,1509,2025-11-29 to 2025-11-30,Munnar,3.6
+MUN055,Rental Bike,2,1059,2025-11-01 to 2025-11-02,Munnar,4.8
+MUN056,Tempo,12,3323,2025-11-26 to 2025-12-02,Munnar,4.0
+MUN057,Hatchback,4,2183,Available,Munnar,3.9
+MUN058,SUV,7,2775,2025-10-01 to 2025-10-07,Munnar,4.3
+MUN059,Tempo,12,4238,2025-10-31 to 2025-11-02,Munnar,4.5
+MUN060,Hatchback,5,2017,2025-09-24 to 2025-09-25,Munnar,4.5

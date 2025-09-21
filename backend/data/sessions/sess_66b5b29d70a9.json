@@ -1,0 +1,69 @@
+{
+  "session_id": "sess_66b5b29d70a9",
+  "collected": {
+    "destination": "Wayanad",
+    "pax_total": 2,
+    "budget_per_person": 2025
+  },
+  "decisions": {},
+  "alternatives": {},
+  "history": [
+    {
+      "role": "assistant",
+      "message": "Hello! I'm RoamAI, your travel planning assistant. I'll help you create a personalized itinerary for your trip. Tell me where you'd like to go, when, and with how many people!",
+      "timestamp": "2025-09-20T01:09:01.237270",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "I am planning for a trip to wayanad with 3 other of my friend on 2nd of October to 5th of October",
+      "timestamp": "2025-09-20T01:10:04.524747",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "What's your travel start date?",
+      "timestamp": "2025-09-20T01:10:04.529792",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "2nd of October",
+      "timestamp": "2025-09-20T01:10:12.882654",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "What's your travel start date?",
+      "timestamp": "2025-09-20T01:10:12.885443",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "02/10/2025",
+      "timestamp": "2025-09-20T01:10:24.840310",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "What's your travel start date?",
+      "timestamp": "2025-09-20T01:10:24.844471",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "No further clarification needed",
+      "timestamp": "2025-09-20T01:10:59.741712",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "What's your travel start date?",
+      "timestamp": "2025-09-20T01:10:59.743069",
+      "structured_data": null
+    }
+  ],
+  "status": "awaiting_clarification",
+  "created_at": "2025-09-20T01:09:01.236315",
+  "updated_at": "2025-09-20T01:10:59.743077"
+}

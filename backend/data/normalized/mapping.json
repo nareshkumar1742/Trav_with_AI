@@ -1,0 +1,35 @@
+{
+  "timestamp": "2025-09-21T00:22:15.618227",
+  "discovered_files": [
+    {
+      "filepath": "data\\user_csvs\\hotels_availability.csv",
+      "filename": "hotels_availability.csv",
+      "mapped_to": "hotels_availability",
+      "confidence": 19
+    },
+    {
+      "filepath": "data\\user_csvs\\hotels_booking.csv",
+      "filename": "hotels_booking.csv",
+      "mapped_to": "hotels",
+      "confidence": 14
+    },
+    {
+      "filepath": "data\\user_csvs\\tourism_spot.csv",
+      "filename": "tourism_spot.csv",
+      "mapped_to": "tourism_spots",
+      "confidence": 7
+    },
+    {
+      "filepath": "data\\user_csvs\\vehicles_details.csv",
+      "filename": "vehicles_details.csv",
+      "mapped_to": "vehicles",
+      "confidence": 8
+    }
+  ],
+  "final_mapping": {
+    "hotels_availability": "data\\user_csvs\\hotels_availability.csv",
+    "hotels": "data\\user_csvs\\hotels_booking.csv",
+    "tourism_spots": "data\\user_csvs\\tourism_spot.csv",
+    "vehicles": "data\\user_csvs\\vehicles_details.csv"
+  }
+}

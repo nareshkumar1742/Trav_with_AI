@@ -1,0 +1,1313 @@
+{
+  "session_id": "sess_e3bcba23f04d",
+  "collected": {
+    "destination": "wayanad",
+    "start_date": "2025-10-02",
+    "end_date": "2025-10-05",
+    "nights": 3,
+    "pax_total": 8,
+    "budget_per_person": 15000,
+    "travel_mode_preference": "van"
+  },
+  "decisions": {
+    "chosen": {
+      "vehicle": {
+        "vehicle_id": "WAY005",
+        "vehicle_type": "Bus",
+        "seats": 49,
+        "budget_per_day": 11315,
+        "budget_per_km": 0,
+        "booked_ranges": [],
+        "place": "Wayanad",
+        "rating": 4.6,
+        "notes": "",
+        "total_cost": 45260,
+        "cost_per_person": 5657.5,
+        "is_available": true,
+        "scores": {
+          "cost_fit": 0.9228333333333334,
+          "availability": 1.0,
+          "rating": 0.9199999999999999,
+          "activity_match": 0.5,
+          "final_score": 0.8781333333333332
+        },
+        "final_score": 0.8781333333333332
+      },
+      "hotel": {
+        "hotel_id": "H002",
+        "hotel_name": "Paradise Retreat",
+        "place": "Wayanad",
+        "address": "855, Kalpetta, Wayanad",
+        "pincode": 670731,
+        "hotel_type": "Heritage Hotel",
+        "amenities": [
+          "Room Service",
+          "Camp Fire",
+          "Spa",
+          "Balcony View",
+          "Breakfast",
+          "AC",
+          "Garden"
+        ],
+        "rating": 4.8,
+        "base_price_per_night": 0,
+        "rooms_needed": 4,
+        "nights": 3,
+        "price_per_night": 4590,
+        "total_cost": 55080,
+        "cost_per_person": 6885.0,
+        "is_available": true,
+        "availability_details": [
+          {
+            "hotel_id": "H002",
+            "available_rooms": 15,
+            "head_count_per_room": 6,
+            "availability_start": "2025-09-26",
+            "availability_end": "2025-10-15",
+            "price_override_per_night": 4590
+          }
+        ],
+        "scores": {
+          "cost_fit": 0.9410000000000001,
+          "availability": 1.0,
+          "rating": 0.96,
+          "activity_match": 1.0,
+          "final_score": 0.9684
+        },
+        "final_score": 0.9684
+      },
+      "spots_schedule": [
+        {
+          "day": 1,
+          "spots": [
+            {
+              "spot_id": "Pazhassi Tomb",
+              "name": "Pazhassi Tomb",
+              "place": "Wayanad",
+              "entry_fee": 25,
+              "activities": [
+                "Historical Visit",
+                "Photography"
+              ],
+              "rating": 4.7,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.9400000000000001,
+                "activity_match": 0.5,
+                "final_score": 0.913
+              },
+              "final_score": 0.913
+            },
+            {
+              "spot_id": "Edakkal Caves",
+              "name": "Edakkal Caves",
+              "place": "Wayanad",
+              "entry_fee": 100,
+              "activities": [
+                "Cave Exploration",
+                "History",
+                "Photography"
+              ],
+              "rating": 4.6,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.9199999999999999,
+                "activity_match": 0.5,
+                "final_score": 0.909
+              },
+              "final_score": 0.909
+            },
+            {
+              "spot_id": "Kuruva Island",
+              "name": "Kuruva Island",
+              "place": "Wayanad",
+              "entry_fee": 100,
+              "activities": [
+                "River Rafting",
+                "Bird Watching",
+                "Nature Walk"
+              ],
+              "rating": 4.6,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.9199999999999999,
+                "activity_match": 0.5,
+                "final_score": 0.909
+              },
+              "final_score": 0.909
+            }
+          ],
+          "total_entry_fees": 225
+        },
+        {
+          "day": 2,
+          "spots": [
+            {
+              "spot_id": "Pookode Lake",
+              "name": "Pookode Lake",
+              "place": "Wayanad",
+              "entry_fee": 75,
+              "activities": [
+                "Boating",
+                "Nature Walk",
+                "Bird Watching"
+              ],
+              "rating": 4.4,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.8800000000000001,
+                "activity_match": 0.5,
+                "final_score": 0.901
+              },
+              "final_score": 0.901
+            },
+            {
+              "spot_id": "Meenmutty Falls",
+              "name": "Meenmutty Falls",
+              "place": "Wayanad",
+              "entry_fee": 75,
+              "activities": [
+                "Trekking",
+                "Waterfall Visit",
+                "Photography"
+              ],
+              "rating": 4.3,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.86,
+                "activity_match": 0.5,
+                "final_score": 0.897
+              },
+              "final_score": 0.897
+            },
+            {
+              "spot_id": "Banasura Sagar Dam",
+              "name": "Banasura Sagar Dam",
+              "place": "Wayanad",
+              "entry_fee": 50,
+              "activities": [
+                "Boating",
+                "Photography",
+                "Sightseeing"
+              ],
+              "rating": 4.0,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.8,
+                "activity_match": 0.5,
+                "final_score": 0.885
+              },
+              "final_score": 0.885
+            }
+          ],
+          "total_entry_fees": 200
+        },
+        {
+          "day": 3,
+          "spots": [
+            {
+              "spot_id": "Thirunelli Temple",
+              "name": "Thirunelli Temple",
+              "place": "Wayanad",
+              "entry_fee": 0,
+              "activities": [
+                "Religious Visit",
+                "Architecture",
+                "Photography"
+              ],
+              "rating": 4.0,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.8,
+                "activity_match": 0.5,
+                "final_score": 0.885
+              },
+              "final_score": 0.885
+            },
+            {
+              "spot_id": "Soochipara Falls",
+              "name": "Soochipara Falls",
+              "place": "Wayanad",
+              "entry_fee": 50,
+              "activities": [
+                "Waterfall Visit",
+                "Photography",
+                "Swimming"
+              ],
+              "rating": 3.6,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 1.0,
+                "availability": 1.0,
+                "rating": 0.72,
+                "activity_match": 0.5,
+                "final_score": 0.869
+              },
+              "final_score": 0.869
+            },
+            {
+              "spot_id": "Chembra Peak",
+              "name": "Chembra Peak",
+              "place": "Wayanad",
+              "entry_fee": 200,
+              "activities": [
+                "Trekking",
+                "Photography",
+                "Nature Walk"
+              ],
+              "rating": 4.7,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 0.7,
+                "availability": 1.0,
+                "rating": 0.9400000000000001,
+                "activity_match": 0.5,
+                "final_score": 0.793
+              },
+              "final_score": 0.793
+            }
+          ],
+          "total_entry_fees": 250
+        },
+        {
+          "day": 4,
+          "spots": [
+            {
+              "spot_id": "Wayanad Wildlife Sanctuary",
+              "name": "Wayanad Wildlife Sanctuary",
+              "place": "Wayanad",
+              "entry_fee": 150,
+              "activities": [
+                "Wildlife Safari",
+                "Bird Watching",
+                "Photography"
+              ],
+              "rating": 4.7,
+              "open_hours": "",
+              "scores": {
+                "cost_fit": 0.7,
+                "availability": 1.0,
+                "rating": 0.9400000000000001,
+                "activity_match": 0.5,
+                "final_score": 0.793
+              },
+              "final_score": 0.793
+            }
+          ],
+          "total_entry_fees": 150
+        }
+      ]
+    },
+    "alternatives": {
+      "vehicles": [
+        {
+          "vehicle_id": "WAY005",
+          "vehicle_type": "Bus",
+          "seats": 49,
+          "budget_per_day": 11315,
+          "budget_per_km": 0,
+          "booked_ranges": [],
+          "place": "Wayanad",
+          "rating": 4.6,
+          "notes": "",
+          "total_cost": 45260,
+          "cost_per_person": 5657.5,
+          "is_available": true,
+          "scores": {
+            "cost_fit": 0.9228333333333334,
+            "availability": 1.0,
+            "rating": 0.9199999999999999,
+            "activity_match": 0.5,
+            "final_score": 0.8781333333333332
+          },
+          "final_score": 0.8781333333333332
+        },
+        {
+          "vehicle_id": "WAY008",
+          "vehicle_type": "Bus",
+          "seats": 49,
+          "budget_per_day": 11305,
+          "budget_per_km": 0,
+          "booked_ranges": [
+            {
+              "start": "2025-11-15",
+              "end": "2025-11-20"
+            }
+          ],
+          "place": "Wayanad",
+          "rating": 3.7,
+          "notes": "",
+          "total_cost": 45220,
+          "cost_per_person": 5652.5,
+          "is_available": true,
+          "scores": {
+            "cost_fit": 0.9231666666666667,
+            "availability": 1.0,
+            "rating": 0.74,
+            "activity_match": 0.5,
+            "final_score": 0.8422666666666666
+          },
+          "final_score": 0.8422666666666666
+        },
+        {
+          "vehicle_id": "WAY009",
+          "vehicle_type": "Van",
+          "seats": 8,
+          "budget_per_day": 3330,
+          "budget_per_km": 0,
+          "booked_ranges": [
+            {
+              "start": "2025-12-07",
+              "end": "2025-12-12"
+            }
+          ],
+          "place": "Wayanad",
+          "rating": 4.8,
+          "notes": "",
+          "total_cost": 13320,
+          "cost_per_person": 1665.0,
+          "is_available": true,
+          "scores": {
+            "cost_fit": 0.8109999999999999,
+            "availability": 1.0,
+            "rating": 0.96,
+            "activity_match": 0.5,
+            "final_score": 0.8413999999999999
+          },
+          "final_score": 0.8413999999999999
+        }
+      ],
+      "hotels": [
+        {
+          "hotel_id": "H002",
+          "hotel_name": "Paradise Retreat",
+          "place": "Wayanad",
+          "address": "855, Kalpetta, Wayanad",
+          "pincode": 670731,
+          "hotel_type": "Heritage Hotel",
+          "amenities": [
+            "Room Service",
+            "Camp Fire",
+            "Spa",
+            "Balcony View",
+            "Breakfast",
+            "AC",
+            "Garden"
+          ],
+          "rating": 4.8,
+          "base_price_per_night": 0,
+          "rooms_needed": 4,
+          "nights": 3,
+          "price_per_night": 4590,
+          "total_cost": 55080,
+          "cost_per_person": 6885.0,
+          "is_available": true,
+          "availability_details": [
+            {
+              "hotel_id": "H002",
+              "available_rooms": 15,
+              "head_count_per_room": 6,
+              "availability_start": "2025-09-26",
+              "availability_end": "2025-10-15",
+              "price_override_per_night": 4590
+            }
+          ],
+          "scores": {
+            "cost_fit": 0.9410000000000001,
+            "availability": 1.0,
+            "rating": 0.96,
+            "activity_match": 1.0,
+            "final_score": 0.9684
+          },
+          "final_score": 0.9684
+        },
+        {
+          "hotel_id": "H007",
+          "hotel_name": "Silver Moon Resort",
+          "place": "Wayanad",
+          "address": "899, Kalpetta, Wayanad",
+          "pincode": 670731,
+          "hotel_type": "Heritage Hotel",
+          "amenities": [
+            "Garden",
+            "Parking",
+            "Breakfast",
+            "Swimming Pool"
+          ],
+          "rating": 4.2,
+          "base_price_per_night": 0,
+          "rooms_needed": 4,
+          "nights": 3,
+          "price_per_night": 4183,
+          "total_cost": 50196,
+          "cost_per_person": 6274.5,
+          "is_available": true,
+          "availability_details": [
+            {
+              "hotel_id": "H007",
+              "available_rooms": 6,
+              "head_count_per_room": 2,
+              "availability_start": "2025-09-22",
+              "availability_end": "2025-10-18",
+              "price_override_per_night": 4183
+            }
+          ],
+          "scores": {
+            "cost_fit": 0.9817,
+            "availability": 1.0,
+            "rating": 0.8400000000000001,
+            "activity_match": 0.8,
+            "final_score": 0.9306800000000001
+          },
+          "final_score": 0.9306800000000001
+        },
+        {
+          "hotel_id": "H008",
+          "hotel_name": "Silver Moon Palace",
+          "place": "Wayanad",
+          "address": "395, Kalpetta, Wayanad",
+          "pincode": 673575,
+          "hotel_type": "Resort",
+          "amenities": [
+            "Breakfast",
+            "Spa",
+            "AC",
+            "Room Service",
+            "WiFi"
+          ],
+          "rating": 3.7,
+          "base_price_per_night": 0,
+          "rooms_needed": 4,
+          "nights": 3,
+          "price_per_night": 5644,
+          "total_cost": 67728,
+          "cost_per_person": 8466.0,
+          "is_available": true,
+          "availability_details": [
+            {
+              "hotel_id": "H008",
+              "available_rooms": 16,
+              "head_count_per_room": 6,
+              "availability_start": "2025-09-26",
+              "availability_end": "2025-10-10",
+              "price_override_per_night": 5644
+            },
+            {
+              "hotel_id": "H008",
+              "available_rooms": 9,
+              "head_count_per_room": 4,
+              "availability_start": "2025-10-03",
+              "availability_end": "2025-10-31",
+              "price_override_per_night": 4319
+            }
+          ],
+          "scores": {
+            "cost_fit": 0.8356,
+            "availability": 1.0,
+            "rating": 0.74,
+            "activity_match": 1.0,
+            "final_score": 0.8822400000000001
+          },
+          "final_score": 0.8822400000000001
+        }
+      ],
+      "spots": [
+        {
+          "spot_id": "Pazhassi Tomb",
+          "name": "Pazhassi Tomb",
+          "place": "Wayanad",
+          "entry_fee": 25,
+          "activities": [
+            "Historical Visit",
+            "Photography"
+          ],
+          "rating": 4.7,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.9400000000000001,
+            "activity_match": 0.5,
+            "final_score": 0.913
+          },
+          "final_score": 0.913
+        },
+        {
+          "spot_id": "Edakkal Caves",
+          "name": "Edakkal Caves",
+          "place": "Wayanad",
+          "entry_fee": 100,
+          "activities": [
+            "Cave Exploration",
+            "History",
+            "Photography"
+          ],
+          "rating": 4.6,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.9199999999999999,
+            "activity_match": 0.5,
+            "final_score": 0.909
+          },
+          "final_score": 0.909
+        },
+        {
+          "spot_id": "Kuruva Island",
+          "name": "Kuruva Island",
+          "place": "Wayanad",
+          "entry_fee": 100,
+          "activities": [
+            "River Rafting",
+            "Bird Watching",
+            "Nature Walk"
+          ],
+          "rating": 4.6,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.9199999999999999,
+            "activity_match": 0.5,
+            "final_score": 0.909
+          },
+          "final_score": 0.909
+        },
+        {
+          "spot_id": "Pookode Lake",
+          "name": "Pookode Lake",
+          "place": "Wayanad",
+          "entry_fee": 75,
+          "activities": [
+            "Boating",
+            "Nature Walk",
+            "Bird Watching"
+          ],
+          "rating": 4.4,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.8800000000000001,
+            "activity_match": 0.5,
+            "final_score": 0.901
+          },
+          "final_score": 0.901
+        },
+        {
+          "spot_id": "Meenmutty Falls",
+          "name": "Meenmutty Falls",
+          "place": "Wayanad",
+          "entry_fee": 75,
+          "activities": [
+            "Trekking",
+            "Waterfall Visit",
+            "Photography"
+          ],
+          "rating": 4.3,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.86,
+            "activity_match": 0.5,
+            "final_score": 0.897
+          },
+          "final_score": 0.897
+        },
+        {
+          "spot_id": "Banasura Sagar Dam",
+          "name": "Banasura Sagar Dam",
+          "place": "Wayanad",
+          "entry_fee": 50,
+          "activities": [
+            "Boating",
+            "Photography",
+            "Sightseeing"
+          ],
+          "rating": 4.0,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.8,
+            "activity_match": 0.5,
+            "final_score": 0.885
+          },
+          "final_score": 0.885
+        },
+        {
+          "spot_id": "Thirunelli Temple",
+          "name": "Thirunelli Temple",
+          "place": "Wayanad",
+          "entry_fee": 0,
+          "activities": [
+            "Religious Visit",
+            "Architecture",
+            "Photography"
+          ],
+          "rating": 4.0,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.8,
+            "activity_match": 0.5,
+            "final_score": 0.885
+          },
+          "final_score": 0.885
+        },
+        {
+          "spot_id": "Soochipara Falls",
+          "name": "Soochipara Falls",
+          "place": "Wayanad",
+          "entry_fee": 50,
+          "activities": [
+            "Waterfall Visit",
+            "Photography",
+            "Swimming"
+          ],
+          "rating": 3.6,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 1.0,
+            "availability": 1.0,
+            "rating": 0.72,
+            "activity_match": 0.5,
+            "final_score": 0.869
+          },
+          "final_score": 0.869
+        },
+        {
+          "spot_id": "Chembra Peak",
+          "name": "Chembra Peak",
+          "place": "Wayanad",
+          "entry_fee": 200,
+          "activities": [
+            "Trekking",
+            "Photography",
+            "Nature Walk"
+          ],
+          "rating": 4.7,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 0.7,
+            "availability": 1.0,
+            "rating": 0.9400000000000001,
+            "activity_match": 0.5,
+            "final_score": 0.793
+          },
+          "final_score": 0.793
+        },
+        {
+          "spot_id": "Wayanad Wildlife Sanctuary",
+          "name": "Wayanad Wildlife Sanctuary",
+          "place": "Wayanad",
+          "entry_fee": 150,
+          "activities": [
+            "Wildlife Safari",
+            "Bird Watching",
+            "Photography"
+          ],
+          "rating": 4.7,
+          "open_hours": "",
+          "scores": {
+            "cost_fit": 0.7,
+            "availability": 1.0,
+            "rating": 0.9400000000000001,
+            "activity_match": 0.5,
+            "final_score": 0.793
+          },
+          "final_score": 0.793
+        }
+      ]
+    },
+    "estimated_total_cost": 101165,
+    "cost_breakdown": {
+      "vehicle": 45260,
+      "hotel": 55080,
+      "attractions": 825,
+      "cost_per_person": 12645.625
+    },
+    "day_plan": [
+      {
+        "date": "2025-10-02",
+        "day_number": 1,
+        "is_arrival": true,
+        "is_departure": false,
+        "accommodation": "Paradise Retreat",
+        "spots": [
+          {
+            "spot_id": "Pazhassi Tomb",
+            "name": "Pazhassi Tomb",
+            "place": "Wayanad",
+            "entry_fee": 25,
+            "activities": [
+              "Historical Visit",
+              "Photography"
+            ],
+            "rating": 4.7,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.9400000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.913
+            },
+            "final_score": 0.913
+          },
+          {
+            "spot_id": "Edakkal Caves",
+            "name": "Edakkal Caves",
+            "place": "Wayanad",
+            "entry_fee": 100,
+            "activities": [
+              "Cave Exploration",
+              "History",
+              "Photography"
+            ],
+            "rating": 4.6,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.9199999999999999,
+              "activity_match": 0.5,
+              "final_score": 0.909
+            },
+            "final_score": 0.909
+          },
+          {
+            "spot_id": "Kuruva Island",
+            "name": "Kuruva Island",
+            "place": "Wayanad",
+            "entry_fee": 100,
+            "activities": [
+              "River Rafting",
+              "Bird Watching",
+              "Nature Walk"
+            ],
+            "rating": 4.6,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.9199999999999999,
+              "activity_match": 0.5,
+              "final_score": 0.909
+            },
+            "final_score": 0.909
+          }
+        ],
+        "morning": [
+          {
+            "spot_id": "Pazhassi Tomb",
+            "name": "Pazhassi Tomb",
+            "place": "Wayanad",
+            "entry_fee": 25,
+            "activities": [
+              "Historical Visit",
+              "Photography"
+            ],
+            "rating": 4.7,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.9400000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.913
+            },
+            "final_score": 0.913
+          }
+        ],
+        "afternoon": [
+          {
+            "spot_id": "Edakkal Caves",
+            "name": "Edakkal Caves",
+            "place": "Wayanad",
+            "entry_fee": 100,
+            "activities": [
+              "Cave Exploration",
+              "History",
+              "Photography"
+            ],
+            "rating": 4.6,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.9199999999999999,
+              "activity_match": 0.5,
+              "final_score": 0.909
+            },
+            "final_score": 0.909
+          }
+        ],
+        "evening": [
+          {
+            "spot_id": "Kuruva Island",
+            "name": "Kuruva Island",
+            "place": "Wayanad",
+            "entry_fee": 100,
+            "activities": [
+              "River Rafting",
+              "Bird Watching",
+              "Nature Walk"
+            ],
+            "rating": 4.6,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.9199999999999999,
+              "activity_match": 0.5,
+              "final_score": 0.909
+            },
+            "final_score": 0.909
+          }
+        ]
+      },
+      {
+        "date": "2025-10-03",
+        "day_number": 2,
+        "is_arrival": false,
+        "is_departure": false,
+        "accommodation": "Paradise Retreat",
+        "spots": [
+          {
+            "spot_id": "Pookode Lake",
+            "name": "Pookode Lake",
+            "place": "Wayanad",
+            "entry_fee": 75,
+            "activities": [
+              "Boating",
+              "Nature Walk",
+              "Bird Watching"
+            ],
+            "rating": 4.4,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.8800000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.901
+            },
+            "final_score": 0.901
+          },
+          {
+            "spot_id": "Meenmutty Falls",
+            "name": "Meenmutty Falls",
+            "place": "Wayanad",
+            "entry_fee": 75,
+            "activities": [
+              "Trekking",
+              "Waterfall Visit",
+              "Photography"
+            ],
+            "rating": 4.3,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.86,
+              "activity_match": 0.5,
+              "final_score": 0.897
+            },
+            "final_score": 0.897
+          },
+          {
+            "spot_id": "Banasura Sagar Dam",
+            "name": "Banasura Sagar Dam",
+            "place": "Wayanad",
+            "entry_fee": 50,
+            "activities": [
+              "Boating",
+              "Photography",
+              "Sightseeing"
+            ],
+            "rating": 4.0,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.8,
+              "activity_match": 0.5,
+              "final_score": 0.885
+            },
+            "final_score": 0.885
+          }
+        ],
+        "morning": [
+          {
+            "spot_id": "Pookode Lake",
+            "name": "Pookode Lake",
+            "place": "Wayanad",
+            "entry_fee": 75,
+            "activities": [
+              "Boating",
+              "Nature Walk",
+              "Bird Watching"
+            ],
+            "rating": 4.4,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.8800000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.901
+            },
+            "final_score": 0.901
+          }
+        ],
+        "afternoon": [
+          {
+            "spot_id": "Meenmutty Falls",
+            "name": "Meenmutty Falls",
+            "place": "Wayanad",
+            "entry_fee": 75,
+            "activities": [
+              "Trekking",
+              "Waterfall Visit",
+              "Photography"
+            ],
+            "rating": 4.3,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.86,
+              "activity_match": 0.5,
+              "final_score": 0.897
+            },
+            "final_score": 0.897
+          }
+        ],
+        "evening": [
+          {
+            "spot_id": "Banasura Sagar Dam",
+            "name": "Banasura Sagar Dam",
+            "place": "Wayanad",
+            "entry_fee": 50,
+            "activities": [
+              "Boating",
+              "Photography",
+              "Sightseeing"
+            ],
+            "rating": 4.0,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.8,
+              "activity_match": 0.5,
+              "final_score": 0.885
+            },
+            "final_score": 0.885
+          }
+        ]
+      },
+      {
+        "date": "2025-10-04",
+        "day_number": 3,
+        "is_arrival": false,
+        "is_departure": false,
+        "accommodation": "Paradise Retreat",
+        "spots": [
+          {
+            "spot_id": "Thirunelli Temple",
+            "name": "Thirunelli Temple",
+            "place": "Wayanad",
+            "entry_fee": 0,
+            "activities": [
+              "Religious Visit",
+              "Architecture",
+              "Photography"
+            ],
+            "rating": 4.0,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.8,
+              "activity_match": 0.5,
+              "final_score": 0.885
+            },
+            "final_score": 0.885
+          },
+          {
+            "spot_id": "Soochipara Falls",
+            "name": "Soochipara Falls",
+            "place": "Wayanad",
+            "entry_fee": 50,
+            "activities": [
+              "Waterfall Visit",
+              "Photography",
+              "Swimming"
+            ],
+            "rating": 3.6,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.72,
+              "activity_match": 0.5,
+              "final_score": 0.869
+            },
+            "final_score": 0.869
+          },
+          {
+            "spot_id": "Chembra Peak",
+            "name": "Chembra Peak",
+            "place": "Wayanad",
+            "entry_fee": 200,
+            "activities": [
+              "Trekking",
+              "Photography",
+              "Nature Walk"
+            ],
+            "rating": 4.7,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 0.7,
+              "availability": 1.0,
+              "rating": 0.9400000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.793
+            },
+            "final_score": 0.793
+          }
+        ],
+        "morning": [
+          {
+            "spot_id": "Thirunelli Temple",
+            "name": "Thirunelli Temple",
+            "place": "Wayanad",
+            "entry_fee": 0,
+            "activities": [
+              "Religious Visit",
+              "Architecture",
+              "Photography"
+            ],
+            "rating": 4.0,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.8,
+              "activity_match": 0.5,
+              "final_score": 0.885
+            },
+            "final_score": 0.885
+          }
+        ],
+        "afternoon": [
+          {
+            "spot_id": "Soochipara Falls",
+            "name": "Soochipara Falls",
+            "place": "Wayanad",
+            "entry_fee": 50,
+            "activities": [
+              "Waterfall Visit",
+              "Photography",
+              "Swimming"
+            ],
+            "rating": 3.6,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 1.0,
+              "availability": 1.0,
+              "rating": 0.72,
+              "activity_match": 0.5,
+              "final_score": 0.869
+            },
+            "final_score": 0.869
+          }
+        ],
+        "evening": [
+          {
+            "spot_id": "Chembra Peak",
+            "name": "Chembra Peak",
+            "place": "Wayanad",
+            "entry_fee": 200,
+            "activities": [
+              "Trekking",
+              "Photography",
+              "Nature Walk"
+            ],
+            "rating": 4.7,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 0.7,
+              "availability": 1.0,
+              "rating": 0.9400000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.793
+            },
+            "final_score": 0.793
+          }
+        ]
+      },
+      {
+        "date": "2025-10-05",
+        "day_number": 4,
+        "is_arrival": false,
+        "is_departure": true,
+        "accommodation": "Paradise Retreat",
+        "spots": [
+          {
+            "spot_id": "Wayanad Wildlife Sanctuary",
+            "name": "Wayanad Wildlife Sanctuary",
+            "place": "Wayanad",
+            "entry_fee": 150,
+            "activities": [
+              "Wildlife Safari",
+              "Bird Watching",
+              "Photography"
+            ],
+            "rating": 4.7,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 0.7,
+              "availability": 1.0,
+              "rating": 0.9400000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.793
+            },
+            "final_score": 0.793
+          }
+        ],
+        "morning": [
+          {
+            "spot_id": "Wayanad Wildlife Sanctuary",
+            "name": "Wayanad Wildlife Sanctuary",
+            "place": "Wayanad",
+            "entry_fee": 150,
+            "activities": [
+              "Wildlife Safari",
+              "Bird Watching",
+              "Photography"
+            ],
+            "rating": 4.7,
+            "open_hours": "",
+            "scores": {
+              "cost_fit": 0.7,
+              "availability": 1.0,
+              "rating": 0.9400000000000001,
+              "activity_match": 0.5,
+              "final_score": 0.793
+            },
+            "final_score": 0.793
+          }
+        ],
+        "afternoon": [],
+        "evening": []
+      }
+    ],
+    "metadata": {
+      "destination": "wayanad",
+      "dates": "2025-10-02 to 2025-10-05",
+      "pax_total": 8,
+      "nights": 3,
+      "generated_at": "2025-09-20T20:19:57.636906"
+    }
+  },
+  "alternatives": {},
+  "history": [
+    {
+      "role": "assistant",
+      "message": "Hello! I'm RoamAI, your travel planning assistant. I'll help you create a personalized itinerary for your trip. Tell me where you'd like to go, when, and with how many people!",
+      "timestamp": "2025-09-20T20:14:39.130959",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "I wanted to travel to wayanad with 3 other of my friends on 2nd of October to 5th of October. Prepare and itenary",
+      "timestamp": "2025-09-20T20:15:16.570902",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "What's your budget per person?",
+      "timestamp": "2025-09-20T20:15:20.291543",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "Estimated around 15000",
+      "timestamp": "2025-09-20T20:15:32.848118",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "## Your Travel Itinerary\n\n**Destination:** wayanad\n**Dates:** 2025-10-02 to 2025-10-05\n**Total Cost:** \u20b941,685\n\n### Transportation\n- **Vehicle:** Van (WAY009)\n- **Cost:** \u20b913,320\n\n### Accommodation\n- **Hotel:** Paradise Retreat\n- **Type:** Heritage Hotel\n- **Cost:** \u20b927,540\n\n### Day Plan\n**Day 1 (2025-10-02):**\n- Pazhassi Tomb\n- Edakkal Caves\n- Kuruva Island\n\n**Day 2 (2025-10-03):**\n- Pookode Lake\n- Meenmutty Falls\n- Banasura Sagar Dam\n\n**Day 3 (2025-10-04):**\n- Thirunelli Temple\n- Soochipara Falls\n- Chembra Peak\n\n**Day 4 (2025-10-05):**\n- Wayanad Wildlife Sanctuary\n\n",
+      "timestamp": "2025-09-20T20:15:42.686026",
+      "structured_data": {
+        "itinerary_generated": true
+      }
+    },
+    {
+      "role": "user",
+      "message": "Sorry actually 8 people are intrested",
+      "timestamp": "2025-09-20T20:17:40.555680",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "## Your Travel Itinerary\n\n**Destination:** wayanad\n**Dates:** 2025-10-02 to 2025-10-05\n**Total Cost:** \u20b9101,165\n\n### Transportation\n- **Vehicle:** Bus (WAY005)\n- **Cost:** \u20b945,260\n\n### Accommodation\n- **Hotel:** Paradise Retreat\n- **Type:** Heritage Hotel\n- **Cost:** \u20b955,080\n\n### Day Plan\n**Day 1 (2025-10-02):**\n- Pazhassi Tomb\n- Edakkal Caves\n- Kuruva Island\n\n**Day 2 (2025-10-03):**\n- Pookode Lake\n- Meenmutty Falls\n- Banasura Sagar Dam\n\n**Day 3 (2025-10-04):**\n- Thirunelli Temple\n- Soochipara Falls\n- Chembra Peak\n\n**Day 4 (2025-10-05):**\n- Wayanad Wildlife Sanctuary\n\n",
+      "timestamp": "2025-09-20T20:17:50.018429",
+      "structured_data": {
+        "itinerary_generated": true
+      }
+    },
+    {
+      "role": "user",
+      "message": "We dont need a 10 to 12 seater vans are good enough",
+      "timestamp": "2025-09-20T20:19:07.078699",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "## Your Travel Itinerary\n\n**Destination:** wayanad\n**Dates:** 2025-10-02 to 2025-10-05\n**Total Cost:** \u20b9101,165\n\n### Transportation\n- **Vehicle:** Bus (WAY005)\n- **Cost:** \u20b945,260\n\n### Accommodation\n- **Hotel:** Paradise Retreat\n- **Type:** Heritage Hotel\n- **Cost:** \u20b955,080\n\n### Day Plan\n**Day 1 (2025-10-02):**\n- Pazhassi Tomb\n- Edakkal Caves\n- Kuruva Island\n\n**Day 2 (2025-10-03):**\n- Pookode Lake\n- Meenmutty Falls\n- Banasura Sagar Dam\n\n**Day 3 (2025-10-04):**\n- Thirunelli Temple\n- Soochipara Falls\n- Chembra Peak\n\n**Day 4 (2025-10-05):**\n- Wayanad Wildlife Sanctuary\n\n",
+      "timestamp": "2025-09-20T20:19:16.809506",
+      "structured_data": {
+        "itinerary_generated": true
+      }
+    },
+    {
+      "role": "user",
+      "message": "It will be good if you give a 10 to 12 seater vans",
+      "timestamp": "2025-09-20T20:19:56.591565",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "## Your Travel Itinerary\n\n**Destination:** wayanad\n**Dates:** 2025-10-02 to 2025-10-05\n**Total Cost:** \u20b9101,165\n\n### Transportation\n- **Vehicle:** Bus (WAY005)\n- **Cost:** \u20b945,260\n\n### Accommodation\n- **Hotel:** Paradise Retreat\n- **Type:** Heritage Hotel\n- **Cost:** \u20b955,080\n\n### Day Plan\n**Day 1 (2025-10-02):**\n- Pazhassi Tomb\n- Edakkal Caves\n- Kuruva Island\n\n**Day 2 (2025-10-03):**\n- Pookode Lake\n- Meenmutty Falls\n- Banasura Sagar Dam\n\n**Day 3 (2025-10-04):**\n- Thirunelli Temple\n- Soochipara Falls\n- Chembra Peak\n\n**Day 4 (2025-10-05):**\n- Wayanad Wildlife Sanctuary\n\n",
+      "timestamp": "2025-09-20T20:20:07.046250",
+      "structured_data": {
+        "itinerary_generated": true
+      }
+    }
+  ],
+  "status": "itinerary_ready",
+  "created_at": "2025-09-20T20:14:39.130239",
+  "updated_at": "2025-09-20T20:20:07.046270"
+}

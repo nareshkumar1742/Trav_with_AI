@@ -1,0 +1,49 @@
+hotel_id,hotel_name,place,address,pincode,type_of_hotel,amenities,rating
+H001,Golden Resort,Wayanad,"342, Kalpetta, Wayanad",673575,Boutique Hotel,"Camp Fire, Gym, Room Service, Spa, Breakfast",3.2
+H002,Paradise Retreat,Wayanad,"855, Kalpetta, Wayanad",670731,Heritage Hotel,"Room Service, Camp Fire, Spa, Balcony View, Breakfast, AC, Garden",4.8
+H003,Green Valley Stay,Wayanad,"699, Vythiri, Wayanad",673575,Boutique Hotel,"Restaurant, Room Service, Spa",4.9
+H004,Paradise Hotel,Wayanad,"820, Vythiri, Wayanad",673575,Heritage Hotel,"Breakfast, Camp Fire, Restaurant, Spa, WiFi, Balcony View",3.3
+H005,Hill View Palace,Wayanad,"880, Kalpetta, Wayanad",673592,Heritage Hotel,"WiFi, Gym, Restaurant, Parking",4.6
+H006,Royal Hotel,Wayanad,"676, Kalpetta, Wayanad",673575,Boutique Hotel,"Restaurant, Parking, Swimming Pool, Balcony View, AC, Gym",4.0
+H007,Silver Moon Resort,Wayanad,"899, Kalpetta, Wayanad",670731,Heritage Hotel,"Garden, Parking, Breakfast, Swimming Pool",4.2
+H008,Silver Moon Palace,Wayanad,"395, Kalpetta, Wayanad",673575,Resort,"Breakfast, Spa, AC, Room Service, WiFi",3.7
+H009,Silver Moon Retreat,Wayanad,"680, Mananthavady, Wayanad",673121,Dorm,"Room Service, Parking, Spa, Restaurant, Garden",4.4
+H010,Paradise Hotel,Wayanad,"681, Sulthan Bathery, Wayanad",673592,Homestay,"Garden, AC, Parking, Spa",4.1
+H011,Golden Stay,Wayanad,"441, Vythiri, Wayanad",670731,Dorm,"Gym, AC, WiFi, Room Service, Balcony View, Spa",4.8
+H012,Paradise Inn,Wayanad,"291, Kalpetta, Wayanad",670731,Boutique Hotel,"WiFi, Balcony View, Parking",3.4
+H013,Paradise Resort,Varkala,"251, North Cliff, Varkala",695144,Hotel,"Swimming Pool, Gym, Spa, WiFi, Garden, Room Service, Balcony View",3.5
+H014,Green Valley Lodge,Varkala,"798, North Cliff, Varkala",695144,Heritage Hotel,"Camp Fire, Room Service, Gym, Breakfast",4.1
+H015,Hill View Palace,Varkala,"821, South Cliff, Varkala",695144,Boutique Hotel,"Room Service, Garden, Restaurant, Gym, Spa, AC, Parking",3.9
+H016,Sunrise Palace,Varkala,"770, Papanasham Beach, Varkala",695142,Hotel,"Room Service, Gym, WiFi, Parking, Balcony View",3.2
+H017,Royal Stay,Varkala,"328, Papanasham Beach, Varkala",695141,Resort,"Camp Fire, WiFi, Spa, AC",4.4
+H018,Sunset Palace,Varkala,"556, Papanasham Beach, Varkala",695144,Dorm,"Breakfast, WiFi, Spa, Garden, AC, Room Service",4.8
+H019,Sunset Palace,Varkala,"966, North Cliff, Varkala",695143,Homestay,"Spa, AC, Room Service, Garden, WiFi",4.0
+H020,Sunset Palace,Varkala,"399, North Cliff, Varkala",695143,Resort,"AC, Camp Fire, Gym, Balcony View, Breakfast, WiFi",4.2
+H021,Green Valley Resort,Varkala,"139, Temple Road, Varkala",695144,Heritage Hotel,"Breakfast, Parking, Spa, Restaurant",3.4
+H022,Silver Moon Lodge,Varkala,"285, Temple Road, Varkala",695144,Resort,"Swimming Pool, Gym, Breakfast, Room Service, Garden",5.0
+H023,Royal Inn,Varkala,"800, North Cliff, Varkala",695141,Resort,"WiFi, AC, Breakfast",4.2
+H024,Paradise Palace,Varkala,"578, North Cliff, Varkala",695142,Hotel,"AC, Parking, Restaurant, Camp Fire, Swimming Pool, Spa",4.6
+H025,Hill View Retreat,Vagamon,"952, Pine Valley, Vagamon",685505,Resort,"Balcony View, Spa, AC, WiFi, Swimming Pool, Parking, Restaurant",4.7
+H026,Hill View Inn,Vagamon,"871, Kurisumala, Vagamon",685503,Hotel,"Breakfast, Restaurant, Room Service, Spa, Balcony View, AC, Parking",4.3
+H027,Sunset Lodge,Vagamon,"109, Elappara, Vagamon",685506,Dorm,"Balcony View, Gym, Camp Fire, Spa, Garden",4.5
+H028,Golden Retreat,Vagamon,"477, Elappara, Vagamon",685506,Heritage Hotel,"Parking, Restaurant, WiFi, Swimming Pool, AC, Garden, Room Service",4.5
+H029,Sunset Stay,Vagamon,"507, Pine Valley, Vagamon",685505,Homestay,"Gym, WiFi, Restaurant, Parking",3.7
+H030,Golden Retreat,Vagamon,"530, Pine Valley, Vagamon",685504,Homestay,"WiFi, Spa, Gym",4.1
+H031,Sunrise Inn,Vagamon,"459, Elappara, Vagamon",685503,Hotel,"Parking, WiFi, Spa",4.4
+H032,Silver Moon Palace,Vagamon,"436, Kurisumala, Vagamon",685505,Resort,"AC, Gym, Parking, Garden, Room Service",3.5
+H033,Royal Stay,Vagamon,"761, Pine Valley, Vagamon",685504,Heritage Hotel,"WiFi, Gym, Parking, Room Service",4.2
+H034,Royal Stay,Vagamon,"370, Meadows Road, Vagamon",685504,Dorm,"Breakfast, Room Service, Camp Fire, Parking, AC",4.9
+H035,Golden Inn,Vagamon,"654, Meadows Road, Vagamon",685506,Homestay,"Breakfast, Garden, Parking",3.9
+H036,Silver Moon Hotel,Vagamon,"259, Pine Valley, Vagamon",685506,Camp Stay,"Swimming Pool, Spa, Gym",3.1
+H037,Green Valley Hotel,Munnar,"831, Old Munnar, Munnar",685565,Heritage Hotel,"WiFi, Swimming Pool, Room Service",4.5
+H038,Royal Lodge,Munnar,"462, Chithirapuram, Munnar",685566,Homestay,"Garden, Spa, Parking, Breakfast, Swimming Pool",4.9
+H039,Royal Stay,Munnar,"161, Tea Garden Area, Munnar",685613,Hotel,"Room Service, Swimming Pool, Camp Fire, Breakfast",3.8
+H040,Sunrise Stay,Munnar,"238, Tea Garden Area, Munnar",685565,Heritage Hotel,"AC, Gym, Swimming Pool, WiFi, Parking",4.6
+H041,Royal Palace,Munnar,"558, Tea Garden Area, Munnar",685613,Heritage Hotel,"Parking, Camp Fire, Swimming Pool, Breakfast",3.3
+H042,Golden Palace,Munnar,"480, Tea Garden Area, Munnar",685565,Resort,"Parking, Room Service, Balcony View, Gym, Garden, Breakfast",4.2
+H043,Silver Moon Retreat,Munnar,"27, Pallivasal, Munnar",685612,Camp Stay,"Balcony View, Garden, AC, Breakfast",5.0
+H044,Golden Retreat,Munnar,"782, Tea Garden Area, Munnar",685613,Heritage Hotel,"Room Service, Balcony View, Gym, Parking, Camp Fire, AC",3.9
+H045,Sunrise Resort,Munnar,"357, Chithirapuram, Munnar",685566,Boutique Hotel,"Restaurant, Balcony View, Swimming Pool, Camp Fire, AC",3.8
+H046,Golden Inn,Munnar,"834, Chithirapuram, Munnar",685612,Camp Stay,"Swimming Pool, Restaurant, Parking, Balcony View, AC, Spa",3.8
+H047,Green Valley Inn,Munnar,"424, Chithirapuram, Munnar",685612,Homestay,"Room Service, Restaurant, Garden, Gym",4.3
+H048,Green Valley Hotel,Munnar,"563, Pallivasal, Munnar",685613,Boutique Hotel,"Gym, AC, Swimming Pool, Breakfast, WiFi",4.4

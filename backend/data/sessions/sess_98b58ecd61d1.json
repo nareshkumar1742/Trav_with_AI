@@ -1,0 +1,45 @@
+{
+  "session_id": "sess_98b58ecd61d1",
+  "collected": {
+    "destination": "Wayanad",
+    "start_date": "2025-10-02",
+    "end_date": "2025-10-05"
+  },
+  "decisions": {},
+  "alternatives": {},
+  "history": [
+    {
+      "role": "assistant",
+      "message": "Hello! I'm RoamAI, your travel planning assistant. I'll help you create a personalized itinerary for your trip. Tell me where you'd like to go, when, and with how many people!",
+      "timestamp": "2025-09-20T12:31:57.630245",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "I wanted to travel to wayanad with three other of my friends on 2nd october to 5th october",
+      "timestamp": "2025-09-20T12:32:07.700502",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "How many people will be traveling?",
+      "timestamp": "2025-09-20T12:32:15.016886",
+      "structured_data": null
+    },
+    {
+      "role": "user",
+      "message": "4",
+      "timestamp": "2025-09-20T12:32:20.847084",
+      "structured_data": null
+    },
+    {
+      "role": "assistant",
+      "message": "How many people will be traveling?",
+      "timestamp": "2025-09-20T12:32:27.099337",
+      "structured_data": null
+    }
+  ],
+  "status": "awaiting_clarification",
+  "created_at": "2025-09-20T12:31:57.629259",
+  "updated_at": "2025-09-20T12:32:27.099351"
+}
